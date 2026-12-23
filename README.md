@@ -1,4 +1,4 @@
-<a href="https://salman.dragondevs.co">
+<a href="https://skdrh.com">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
@@ -9,7 +9,7 @@
 <p align="center">
   <a href="https://x.com/skdrh_"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/links/x-dark.svg"><img alt="X: skdrh_" src="./assets/links/x-light.svg"></picture></a>
   <a href="https://www.linkedin.com/in/skdrh/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/links/linkedin-dark.svg"><img alt="LinkedIn: skdrh" src="./assets/links/linkedin-light.svg"></picture></a>
-  <a href="https://salman.dragondevs.co"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/links/portfolio-dark.svg"><img alt="Portfolio: salman.dragondevs.co" src="./assets/links/portfolio-light.svg"></picture></a>
+  <a href="https://skdrh.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/links/portfolio-dark.svg"><img alt="Portfolio: skdrh.com" src="./assets/links/portfolio-light.svg"></picture></a>
   <a href="https://dragondevs.co"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/links/dragondevs-dark.svg"><img alt="dragondevs.co" src="./assets/links/dragondevs-light.svg"></picture></a>
   <a href="https://bizstock.net"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/links/bizstock-dark.svg"><img alt="Bizstock" src="./assets/links/bizstock-light.svg"></picture></a>
 </p>
@@ -37,7 +37,7 @@ I build products end to end: the idea, the scalable architecture, the UI, the AP
 | 🖼️&nbsp;**Gallery&nbsp;Next** | Image uploads with permissions and Google/GitHub sign-in. |
 | 🎓&nbsp;**School&nbsp;LMS** | School & college learning platform, built with OBS. I did the UI and core features. |
 
-<sub>…plus 20+ more on <a href="https://salman.dragondevs.co">salman.dragondevs.co</a> →</sub>
+<sub>…plus 20+ more on <a href="https://skdrh.com">skdrh.com</a> →</sub>
 
 ### 🧰 Toolbox
 
@@ -68,10 +68,10 @@ I build products end to end: the idea, the scalable architecture, the UI, the AP
 
 <br>
 
-<a href="https://salman.dragondevs.co">
+<a href="https://skdrh.com">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/cta-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/cta-light.svg">
-    <img alt="Got an idea? Let's build it. Say hello at salman.dragondevs.co" src="./assets/cta-light.svg" width="100%">
+    <img alt="Got an idea? Let's build it. Say hello at skdrh.com" src="./assets/cta-light.svg" width="100%">
   </picture>
 </a>
